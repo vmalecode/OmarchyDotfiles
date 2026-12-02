@@ -1,0 +1,9 @@
+#!/bin/bash
+# Enable the daily night-light-at-sunset timer.
+# Re-runs whenever these change:
+# script:  {{ include "dot_local/bin/executable_nightlight-sunset" | sha256sum }}
+# service: {{ include "dot_config/systemd/user/nightlight-sunset.service" | sha256sum }}
+# timer:   {{ include "dot_config/systemd/user/nightlight-sunset.timer" | sha256sum }}
+set -e
+systemctl --user daemon-reload
+systemctl --user enable --now nightlight-sunset.timer
