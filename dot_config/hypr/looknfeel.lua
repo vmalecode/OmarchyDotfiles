@@ -69,8 +69,9 @@ hl.config({
 -- Used on workspaces toggled with SUPER + / (see workspace-layout.lua).
 hl.config({
   scrolling = {
+    -- Accordian screen width
     -- Focused window ~95% wide, so ~48px of each neighbour peeks in. 0.9 = ~96px.
-    column_width = 0.95,
+    column_width = 0.98,
     -- Always center the focused window.
     focus_fit_method = 0,
   },
